@@ -129,7 +129,7 @@ Tools
 
 # Clone repository
 
-git clone https://github.com/yourusername/CommerceHub.git
+git clone https://github.com/Hohuy2005/multi-brand
 
 # Move to project folder
 
