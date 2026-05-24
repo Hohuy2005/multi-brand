@@ -1,0 +1,19 @@
+version: "3.9"
+
+services:
+  ai-analysis-service-superadmin:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ai-analysis-service-superadmin
+    ports:
+      - "5001:5001"
+    env_file:
+      - .env
+    networks:
+      - backend_default
+    restart: unless-stopped
+
+networks:
+  backend_default:
+    external: true
